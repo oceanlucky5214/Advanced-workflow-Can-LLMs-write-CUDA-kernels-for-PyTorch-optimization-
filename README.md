@@ -1,1 +1,1 @@
-# Advanced-workflow-Can-LLMs-write-CUDA-kernels-for-PyTorch-optimization-
+"Advanced workflow alert: Can LLMs write GPU kernels? Just came across this interesting discussion on the Kernel Bench benchmark, exploring whether large language models can tackle CUDA kernel development. Worth saving for anyone working on optimizing GPU performance with PyTorch. What's your take? Any experiences or challenges to share?"
